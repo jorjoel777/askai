@@ -1,0 +1,7 @@
+{
+  "name": "Jorge Vega Brenes",
+  "role": "Full Stack Developer",
+  "skills": ["React", "Next.js", "Node.js", "LLM", "Web3", "IPFS", "Polygon"],
+  "project": "VisibleAI",
+  "visibleAt": "visibleai.vercel.app"
+}
